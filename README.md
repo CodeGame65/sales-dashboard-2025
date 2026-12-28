@@ -2,7 +2,9 @@
 
 A **Microsoft Power BI** dashboard that shows how sales performed across 2025, and which regions, product categories and customer segments the revenue came from.
 
-![Sales Dashboard 2025 with total cards, charts by region, customer segment, category and date, and a decomposition tree](images/dashboard.jpg)
+![Sales Dashboard 2025 preview with total cards and charts by region, category, customer segment and day](images/dashboard.png)
+
+*Recreated preview, not a screenshot. Charts are drawn from the data in the Power BI report.*
 
 [**View the live dashboard**](https://app.powerbi.com/links/dV63XTp82N?ctid=3c0756a2-b7bd-4da6-af05-cb46a0b63cd5&pbi_source=linkShare) (may require a Power BI sign-in)
 
